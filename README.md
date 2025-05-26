@@ -87,6 +87,7 @@ pip install -r requirements.txt
 {
   "token": "你的机器人 token（从 @BotFather 获取）",
   "admin_id": "你的 Telegram 数字 ID（通过 @userinfobot 获取）"
+  "admin_ids": [你和频道发帖管理员的数字ID],
 }
 ```
 
