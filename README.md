@@ -148,10 +148,6 @@ journalctl -u imneko_bot.service -n 50 --no-pager
 
 ---
 
-## 🧪 测试 & 演示
-😺 投稿猫 - Telegram 投稿机器人：
-🔗 @imnekobot
-
 ---
 
 ## 🧠 作者
