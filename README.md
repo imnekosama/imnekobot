@@ -148,8 +148,6 @@ journalctl -u imneko_bot.service -n 50 --no-pager
 
 ---
 
----
-
 ## 🧠 作者
 夜の猫 (由ChatGPT协助开发) <br>
 Telegram: @imnekosama <br>
